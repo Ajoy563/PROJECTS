@@ -3,10 +3,10 @@
 An AI-powered YouTube video analyzer built using **Python, Streamlit, Agno, and Groq**. It generates video summaries, topic-wise timestamps, key learning points, and structured content analysis.
 
 ## 🚀 Live Demo
-[Try the Application](https://projects-ostcmuyx5xbra3vusr4rar.streamlit.app/)
+https://projects-ostcmuyx5xbra3vusr4rar.streamlit.app/
 
 ## Example
-(https://www.youtube.com/watch?v=kopoLzvh5jY)
+https://www.youtube.com/watch?v=kopoLzvh5jY
 
 
 ## 🛠️ Tech Stack
