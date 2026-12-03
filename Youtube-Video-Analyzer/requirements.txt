@@ -1,5 +1,6 @@
 
+streamlit
 agno
-openai
-python-dotenv
 groq
+python-dotenv
+youtube-transcript-api
